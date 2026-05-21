@@ -1,3 +1,5 @@
+Paper: M3D-VTON: A Monocular-to-3D Virtual Try-On Network ([Link](https://api.nva.unit.no/publication/0198cc716f05-f133302c-c1e4-4504-a363-5ea0f1ed4d66))
+
 # M3D-VTON: A Monocular-to-3D Virtual Try-On Network
 Official code for ICCV2021 paper "M3D-VTON: A Monocular-to-3D Virtual Try-on Network"
 
